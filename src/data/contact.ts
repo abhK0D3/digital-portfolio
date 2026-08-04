@@ -6,16 +6,16 @@
  * email addresses from static HTML/DOM or JS bundle strings.
  */
 
-// Base64 encoded 'abhiyan@txstate.edu'
-const ENCODED_EMAIL = "YWJoaXlhbkB0eHN0YXRlLmVkdQ==";
+// Base64 encoded 'abhiyan16@gmail.com'
+const ENCODED_EMAIL = "YWJoaXlhbjE2QGdtYWlsLmNvbQ==";
 
 export const CONTACT_CONFIG = {
   name: "Abhiyan Sapkota",
-  displayEmailUser: "abhiyan",
-  displayEmailDomain: "txstate.edu",
+  displayEmailUser: "abhiyan16",
+  displayEmailDomain: "gmail.com",
   location: "San Marcos, TX",
   githubUrl: "https://github.com/abhK0D3",
-  linkedinUrl: "https://linkedin.com", // Customizable by user
+  linkedinUrl: "https://linkedin.com",
   resumePdfPath: "/Abhiyan_Sapkota_Resume.pdf"
 };
 
