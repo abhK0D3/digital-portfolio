@@ -11,6 +11,7 @@ export interface ProjectEntry {
   engineeringHighlights: string[];
   demoUrl?: string;
   githubUrl?: string;
+  hideLinks?: boolean;
 }
 
 export const PROJECTS_DATA: ProjectEntry[] = [
@@ -35,7 +36,7 @@ export const PROJECTS_DATA: ProjectEntry[] = [
       "Engineered client-side optimistic UI updates and state management in React for sub-50ms visual feedback during reviews."
     ],
     githubUrl: "https://github.com/abhK0D3",
-    demoUrl: undefined // Set once deployed
+    demoUrl: undefined // Will update once deployed to production
   },
   {
     id: "game-server-engine",
@@ -56,6 +57,6 @@ export const PROJECTS_DATA: ProjectEntry[] = [
       "Utilized custom WebSocket payload serialization to minimize bandwidth usage per frame.",
       "Integrated FastAPI fallback REST API for reconnection state recovery and room matchmaking."
     ],
-    githubUrl: "https://github.com/abhK0D3"
+    hideLinks: true // Hide repository & demo links for closed architecture showcase
   }
 ];

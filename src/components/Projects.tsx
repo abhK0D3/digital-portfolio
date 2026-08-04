@@ -110,35 +110,37 @@ export const Projects: React.FC = () => {
                 </div>
 
                 {/* External Action Links */}
-                <div className="flex items-center gap-3 pt-1 text-xs font-mono">
-                  {project.githubUrl && (
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-[var(--text-secondary)] hover:text-[var(--accent-teal)] transition-colors"
-                    >
-                      <GithubIcon className="w-3.5 h-3.5" />
-                      <span>Code Repository</span>
-                    </a>
-                  )}
+                {!project.hideLinks && (
+                  <div className="flex items-center gap-3 pt-1 text-xs font-mono">
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-[var(--text-secondary)] hover:text-[var(--accent-teal)] transition-colors"
+                      >
+                        <GithubIcon className="w-3.5 h-3.5" />
+                        <span>Code Repository</span>
+                      </a>
+                    )}
 
-                  {project.demoUrl ? (
-                    <a
-                      href={project.demoUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-[var(--accent-teal)] font-semibold hover:underline"
-                    >
-                      <span>Live Demo</span>
-                      <ExternalLink className="w-3.5 h-3.5" />
-                    </a>
-                  ) : (
-                    <span className="text-[var(--text-muted)] italic text-[11px]">
-                      Live Demo / Architecture Spec Coming Soon
-                    </span>
-                  )}
-                </div>
+                    {project.demoUrl ? (
+                      <a
+                        href={project.demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-[var(--accent-teal)] font-semibold hover:underline"
+                      >
+                        <span>Live Demo</span>
+                        <ExternalLink className="w-3.5 h-3.5" />
+                      </a>
+                    ) : (
+                      <span className="text-[var(--text-muted)] italic text-[11px]">
+                        Live Demo / Architecture Spec Coming Soon
+                      </span>
+                    )}
+                  </div>
+                )}
               </div>
             </article>
           ))}
