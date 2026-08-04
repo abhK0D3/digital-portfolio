@@ -34,7 +34,7 @@ export const TECHNICAL_PHILOSOPHY = {
 export const EDUCATION = [
   {
     institution: "Texas State University",
-    location: "San Marcos, TX",
+    location: "Austin, TX",
     timeline: "Aug. 2023 – July 2026"
   },
   {

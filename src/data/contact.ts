@@ -13,7 +13,7 @@ export const CONTACT_CONFIG = {
   name: "Abhiyan Sapkota",
   displayEmailUser: "abhiyan16",
   displayEmailDomain: "gmail.com",
-  location: "San Marcos, TX",
+  location: "Austin, TX",
   githubUrl: "https://github.com/abhK0D3",
   linkedinUrl: "https://linkedin.com",
   resumePdfPath: "/Abhiyan_Sapkota_Resume.pdf"
