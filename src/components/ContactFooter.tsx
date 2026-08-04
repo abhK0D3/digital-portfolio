@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { CONTACT_CONFIG, getDecodedEmail } from "../data/contact";
-import { Copy, Check, FileText, Mail, ShieldCheck } from "lucide-react";
+import { Copy, Check, FileText, Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./SocialIcons";
 
 export const ContactFooter: React.FC = () => {
@@ -58,12 +58,6 @@ export const ContactFooter: React.FC = () => {
                 </>
               )}
             </button>
-          </div>
-
-          {/* Anti-Scraping Privacy Badge */}
-          <div className="pt-1 flex items-center justify-center gap-1.5 text-[11px] font-mono text-[var(--text-muted)]">
-            <ShieldCheck className="w-3.5 h-3.5 text-[var(--accent-teal)]" />
-            <span>Email is regex-obfuscated to prevent automated crawler harvesting</span>
           </div>
         </div>
 
