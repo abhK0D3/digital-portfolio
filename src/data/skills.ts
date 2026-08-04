@@ -35,14 +35,11 @@ export const EDUCATION = [
   {
     institution: "Texas State University",
     location: "San Marcos, TX",
-    degree: "BS in Computer Science",
-    timeline: "Aug. 2023 – July 2026",
-    gpa: "3.18"
+    timeline: "Aug. 2023 – July 2026"
   },
   {
     institution: "Howard University",
     location: "Washington, D.C.",
-    degree: "BS in Computer Science",
     timeline: "Aug. 2015 – Dec. 2018"
   }
 ];

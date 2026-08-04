@@ -63,8 +63,7 @@ export const TechPhilosophy: React.FC = () => {
                   {EDUCATION.map((edu) => (
                     <div key={edu.institution} className="text-xs space-y-0.5">
                       <div className="font-bold text-[var(--text-primary)]">{edu.institution}</div>
-                      <div className="text-[var(--text-secondary)]">{edu.degree}</div>
-                      <div className="text-[var(--text-muted)] font-mono">{edu.timeline} {edu.gpa ? `• GPA: ${edu.gpa}` : ''}</div>
+                      <div className="text-[var(--text-muted)] font-mono">{edu.location} &bull; {edu.timeline}</div>
                     </div>
                   ))}
                 </div>
