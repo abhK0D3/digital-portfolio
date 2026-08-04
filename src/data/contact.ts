@@ -15,7 +15,7 @@ export const CONTACT_CONFIG = {
   displayEmailDomain: "gmail.com",
   location: "Austin, TX",
   githubUrl: "https://github.com/abhK0D3",
-  linkedinUrl: "https://linkedin.com",
+  linkedinUrl: "https://www.linkedin.com/in/abhiyan-sapkota-87689b105/",
   resumePdfPath: "/Abhiyan_Sapkota_Resume.pdf"
 };
 
