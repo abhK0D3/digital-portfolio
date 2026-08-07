@@ -35,8 +35,8 @@ export const PROJECTS_DATA: ProjectEntry[] = [
       "Designed PostgreSQL database schemas with indexed foreign keys for high-performance retention tracking and session state.",
       "Engineered client-side optimistic UI updates and state management in React for sub-50ms visual feedback during reviews."
     ],
-    githubUrl: "https://github.com/abhK0D3",
-    demoUrl: undefined // Will update once deployed to production
+    githubUrl: undefined,
+    demoUrl: "https://flashcards-theta-ebon.vercel.app/"
   },
   {
     id: "game-server-engine",
